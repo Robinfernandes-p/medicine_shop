@@ -152,7 +152,7 @@ class TelyraApp extends StatelessWidget {
       debugShowCheckedModeBanner: false,
       theme: ThemeData(
         primarySwatch: Colors.orange,
-        fontFamily: 'Roboto',https://webnox.in/
+        fontFamily: 'Roboto',
       ),
       home: MedicalSplashScreen(),
     );
